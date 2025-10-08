@@ -1,0 +1,18 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #C7A347;
+  --blackish: #0D0D0D;
+  --charcoal: #1A1A1A;
+}
+
+body { background: var(--blackish); color: #F5F5F5; font-family: Inter, ui-sans-serif, system-ui; }
+.hss-card { background: var(--charcoal); border: 1px solid rgba(199,163,71,0.15); border-radius: 16px; }
+.hss-btn { border-radius: 12px; border: 1px solid rgba(199,163,71,0.4); padding: 0.5rem 1rem; }
+.hss-btn-primary { background: var(--gold); color: var(--blackish); border-color: var(--gold); font-weight: 700; }
+.hss-input { background: var(--charcoal); color: #F5F5F5; border: 1px solid rgba(199,163,71,0.2); border-radius: 12px; padding: 0.5rem 0.75rem; }
+.hss-label { color: var(--gold); font-size: 0.9rem; }
+a.link { color: var(--gold); }
